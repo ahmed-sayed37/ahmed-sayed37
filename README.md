@@ -56,6 +56,7 @@ AI Agent Evaluation • Benchmark Design • Code Review & Testing • Python �
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="35"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="35"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" height="35"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="35"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="35"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="35"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytest/pytest-original.svg" height="35"/>
@@ -115,6 +116,7 @@ AI Agent Evaluation • Benchmark Design • Code Review & Testing • Python �
 ---
 
 ### 🚀 Projects
+- ⏱️ **Task Tracker:** clocks, tasks, billing and payments for freelance work (Python, SQLite, React, TypeScript), with tests and demo data → [code](https://github.com/ahmed-sayed37/freelance-task-tracker)
 - 👥 **Social Connect (team graduation project):** social app in React 19 with posts, comments, friends and chat. I built the first version and the API that runs in the browser → [live](https://ahmed-sayed37.github.io/NXT21_GIZ4_SWD2_G1_Graduation_Project_Team2/) • [code](https://github.com/ahmed-sayed37/NXT21_GIZ4_SWD2_G1_Graduation_Project_Team2)
 - 🛒 **E-commerce (React SPA):** product listing/details, search/filter, favorites, cart and checkout, responsive UI → [live](https://ahmed-sayed37.github.io/E-commerce/) • [code](https://github.com/ahmed-sayed37/E-commerce)
 - 🍽️ **Yummy:** meals app using public API (HTML/CSS/Bootstrap/JS), responsive navigation → [live](https://ahmed-sayed37.github.io/Exam-javascript/) • [code](https://github.com/ahmed-sayed37/Exam-javascript)
