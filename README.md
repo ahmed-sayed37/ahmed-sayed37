@@ -116,6 +116,7 @@ AI Agent Evaluation • Benchmark Design • Code Review & Testing • Python �
 ---
 
 ### 🚀 Projects
+- 👻 **Terminal-Bench task:** AI agents write a script that finds the orders a shop saved but its customers never saw. I built the environment, the solution and tests with nine hidden days (Python, Docker, nginx) → [code](https://github.com/ahmed-sayed37/terminal-bench-tasks)
 - ⏱️ **Task Tracker:** clocks, tasks, billing and payments for freelance work (Python, SQLite, React, TypeScript), with tests and demo data → [code](https://github.com/ahmed-sayed37/freelance-task-tracker)
 - 👥 **Social Connect (team graduation project):** social app in React 19 with posts, comments, friends and chat. I built the first version and the API that runs in the browser → [live](https://ahmed-sayed37.github.io/NXT21_GIZ4_SWD2_G1_Graduation_Project_Team2/) • [code](https://github.com/ahmed-sayed37/NXT21_GIZ4_SWD2_G1_Graduation_Project_Team2)
 - 🛒 **E-commerce (React SPA):** product listing/details, search/filter, favorites, cart and checkout, responsive UI → [live](https://ahmed-sayed37.github.io/E-commerce/) • [code](https://github.com/ahmed-sayed37/E-commerce)
